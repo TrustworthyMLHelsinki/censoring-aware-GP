@@ -1,0 +1,13 @@
+name: censored-gp
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - numpy
+  - scipy
+  - matplotlib
+  - jupyter
+  - nbformat
+  - paramz
+  - pytest
